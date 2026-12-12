@@ -1,0 +1,6 @@
+{
+  "name": "DevTIQ",
+  "description": "DevTIQ technology corporate platform, global internship portal, founder admin console, PDF/QR document generator, and real-time verification system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
